@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Maps to GPX | WindBlows</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main class="popup-shell">
+    <div class="brand-row">
+      <div class="brand-left">
+        <div class="logo-mark">
+          <div class="arrow arrow-1"></div>
+          <div class="arrow arrow-2"></div>
+          <div class="arrow arrow-3"></div>
+        </div>
+        <span class="brand-text">WindBlows</span>
+      </div>
+      <a href="https://ko-fi.com/studio4520" target="_blank" rel="noopener" class="kofi-link" title="Support me on Ko-fi">
+        <img src="assets/kofi-mug.png" alt="Support me on Ko-fi" />
+      </a>
+    </div>
+    <h1 id="stateTitle" class="state-title">Checking this tab...</h1>
+    <p id="stateDetail" class="state-detail">Looking for a supported Google Maps directions route.</p>
+    <button id="openButton" class="open-button" type="button" disabled>
+      Open WindBlows
+    </button>
+  </main>
+
+  <script type="module" src="src/popup-store.mjs"></script>
+</body>
+</html>

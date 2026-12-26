@@ -1,0 +1,144 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Outfit', system-ui, sans-serif;
+  background: #fafafa;
+  color: #1a2535;
+  line-height: 1.6;
+}
+
+.popup-shell {
+  width: 340px;
+  min-height: 276px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ── Brand header ────────────────────────────── */
+.brand-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.kofi-link {
+  display: flex;
+  align-items: center;
+  opacity: 0.7;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.kofi-link:hover {
+  opacity: 1;
+  transform: scale(1.08);
+}
+
+.kofi-link img {
+  height: 22px;
+  width: auto;
+}
+
+.logo-mark {
+  display: flex;
+  align-items: center;
+}
+
+.arrow {
+  width: 10px;
+  height: 10px;
+  border-top: 3px solid;
+  border-right: 3px solid;
+  transform: rotate(45deg);
+  border-radius: 1.5px;
+}
+
+.arrow-1 {
+  border-color: #6B72B8;
+  margin-right: -3px;
+  opacity: 0.6;
+}
+
+.arrow-2 {
+  border-color: #E85D35;
+  margin-right: -3px;
+  opacity: 0.8;
+}
+
+.arrow-3 {
+  border-color: #F0B83A;
+}
+
+.brand-text {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  background: linear-gradient(135deg, #8b89ba, #d17866);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ── State content ───────────────────────────── */
+.state-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #1a2535;
+  letter-spacing: -0.3px;
+}
+
+.state-detail {
+  color: #3a4a5c;
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+/* ── Primary CTA ─────────────────────────────── */
+.open-button {
+  border: 0;
+  border-radius: 30px;
+  padding: 12px 20px;
+  min-height: 48px;
+  font-family: 'Outfit', system-ui, sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #ffffff;
+  background: linear-gradient(135deg, #8b89ba 0%, #d17866 100%);
+  cursor: pointer;
+  transition:
+    transform 0.28s cubic-bezier(0.4, 0, 0.2, 1),
+    box-shadow 0.28s cubic-bezier(0.4, 0, 0.2, 1),
+    opacity 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 8px 24px rgba(139, 137, 186, 0.35);
+}
+
+.open-button:hover:enabled {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(139, 137, 186, 0.5);
+}
+
+.open-button:active:enabled {
+  transform: translateY(0);
+  box-shadow: 0 4px 16px rgba(139, 137, 186, 0.25);
+}
+
+.open-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+  box-shadow: none;
+}
